@@ -1,0 +1,23 @@
+body {
+    @apply bg-background text-foreground;
+    transition: background-color 300ms ease-in-out, color 300ms ease-in-out;
+}
+
+/* Button Micro-Animations */
+.btn-scale {
+    transition: transform 150ms ease-in-out;
+}
+
+.btn-scale:hover {
+    transform: scale(1.02);
+}
+
+.btn-scale:active {
+    transform: scale(0.98);
+}
+
+/* Smooth transitions for interactive elements */
+button,
+a {
+    transition: all 200ms ease-in-out;
+}
